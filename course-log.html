@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course Log · Quantum Physics I · Ian's VLD Site</title>
+<meta name="description" content="Lecture-by-lecture progress through MIT 8.04 Quantum Physics I.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b2130'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23c08a2b'%3E%CF%88%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+<svg class="wave" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><polyline points="788,228.4 792,228.2 796,228.0 800,227.8 804,227.6 808,227.3 812,227.0 816,226.6 820,226.3 824,225.9 828,225.4 832,225.0 836,224.5 840,223.9 844,223.3 848,222.7 852,222.0 856,221.3 860,220.5 864,219.7 868,218.8 872,217.9 876,216.9 880,215.9 884,214.8 888,213.6 892,212.4 896,211.2 900,209.9 904,208.5 908,207.1 912,205.6 916,204.1 920,202.6 924,201.0 928,199.3 932,197.6 936,195.9 940,194.2 944,192.4 948,190.7 952,188.9 956,187.1 960,185.3 964,183.5 968,181.8 972,180.0 976,178.3 980,176.6 984,175.0 988,173.4 992,171.9 996,170.4 1000,169.1 1004,167.7 1008,166.5 1012,165.4 1016,164.3 1020,163.4 1024,162.6 1028,161.9 1032,161.2 1036,160.8 1040,160.4 1044,160.1 1048,160.0 1052,160.0 1056,160.1 1060,160.4 1064,160.8 1068,161.2 1072,161.9 1076,162.6 1080,163.4 1084,164.3 1088,165.4 1092,166.5 1096,167.7 1100,169.1 1104,170.4 1108,171.9 1112,173.4 1116,175.0 1120,176.6 1124,178.3 1128,180.0 1132,181.8 1136,183.5 1140,185.3 1144,187.1 1148,188.9 1152,190.7 1156,192.4 1160,194.2 1164,195.9 1168,197.6 1172,199.3 1176,201.0 1180,202.6 1184,204.1 1188,205.6 1192,207.1 1196,208.5 1200,209.9" fill="none" stroke="#c08a2b" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 6"/><polyline points="788,231.6 792,231.8 796,232.0 800,232.2 804,232.4 808,232.7 812,233.0 816,233.4 820,233.7 824,234.1 828,234.6 832,235.0 836,235.5 840,236.1 844,236.7 848,237.3 852,238.0 856,238.7 860,239.5 864,240.3 868,241.2 872,242.1 876,243.1 880,244.1 884,245.2 888,246.4 892,247.6 896,248.8 900,250.1 904,251.5 908,252.9 912,254.4 916,255.9 920,257.4 924,259.0 928,260.7 932,262.4 936,264.1 940,265.8 944,267.6 948,269.3 952,271.1 956,272.9 960,274.7 964,276.5 968,278.2 972,280.0 976,281.7 980,283.4 984,285.0 988,286.6 992,288.1 996,289.6 1000,290.9 1004,292.3 1008,293.5 1012,294.6 1016,295.7 1020,296.6 1024,297.4 1028,298.1 1032,298.8 1036,299.2 1040,299.6 1044,299.9 1048,300.0 1052,300.0 1056,299.9 1060,299.6 1064,299.2 1068,298.8 1072,298.1 1076,297.4 1080,296.6 1084,295.7 1088,294.6 1092,293.5 1096,292.3 1100,290.9 1104,289.6 1108,288.1 1112,286.6 1116,285.0 1120,283.4 1124,281.7 1128,280.0 1132,278.2 1136,276.5 1140,274.7 1144,272.9 1148,271.1 1152,269.3 1156,267.6 1160,265.8 1164,264.1 1168,262.4 1172,260.7 1176,259.0 1180,257.4 1184,255.9 1188,254.4 1192,252.9 1196,251.5 1200,250.1" fill="none" stroke="#c08a2b" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 6"/><polyline points="788,230.0 792,230.6 796,231.3 800,231.9 804,232.4 808,232.7 812,232.6 816,232.0 820,231.0 824,229.7 828,228.1 832,226.4 836,224.9 840,223.9 844,223.6 848,224.3 852,225.9 856,228.4 860,231.7 864,235.3 868,238.7 872,241.5 876,243.1 880,243.0 884,240.9 888,237.0 892,231.5 896,224.9 900,218.0 904,212.0 908,207.6 912,205.9 916,207.4 920,212.2 924,220.2 928,230.5 932,241.9 936,252.9 940,261.8 944,267.3 948,268.2 952,263.8 956,254.4 960,240.9 964,224.7 968,208.0 972,193.0 976,181.9 980,176.6 984,178.2 988,186.8 992,201.8 996,221.2 1000,242.8 1004,263.7 1008,281.0 1012,292.1 1016,295.4 1020,290.2 1024,276.9 1028,257.1 1032,233.4 1036,208.8 1040,186.7 1044,170.1 1048,161.1 1052,161.1 1056,170.1 1060,186.7 1064,208.8 1068,233.4 1072,257.1 1076,276.9 1080,290.2 1084,295.4 1088,292.1 1092,281.0 1096,263.7 1100,242.8 1104,221.2 1108,201.8 1112,186.8 1116,178.2 1120,176.6 1124,181.9 1128,193.0 1132,208.0 1136,224.7 1140,240.9 1144,254.4 1148,263.8 1152,268.2 1156,267.3 1160,261.8 1164,252.9 1168,241.9 1172,230.5 1176,220.2 1180,212.2 1184,207.4 1188,205.9 1192,207.6 1196,212.0 1200,218.0" fill="none" stroke="#c08a2b" stroke-opacity=".75" stroke-width="2.2"/></svg>
+<div class="wrap">
+<div class="topbar">
+<a class="brand" href="index.html">MIT 8.04 <span>·</span> Ian's VLD log</a>
+<nav class="main" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="course-log.html" aria-current="page">Course Log</a></li><li><a href="journal.html">Journal</a></li><li><a href="bio.html">Learner Bio</a></li><li><a href="evidence.html">Evidence</a></li></ul></nav>
+</div>
+<div class="hero small">
+<p class="kicker">Course Log</p>
+<h1>Lecture by lecture</h1>
+<p class="lede">The full 8.04 calendar with what I’ve finished and the week I did it. 14 of 24 lectures done; Exam 1 taken and corrected.</p>
+</div>
+</div>
+</header>
+<main><div class="wrap">
+
+<section class="card">
+<h2>My course</h2>
+<dl class="facts">
+<dt>Course</dt><dd><a href="https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/">8.04 Quantum Physics I</a> · MIT OpenCourseWare · Prof. Barton Zwiebach</dd>
+<dt>Chosen</dt><dd>September 8, 2026 (Week 2)</dd>
+<dt>Approved</dt><dd>September 2026 by Ms. Amna  <!-- TODO Ian: put the exact approval date here --></dd>
+<dt>Switches</dt><dd>None. I've stayed with 8.04 since Week 2.</dd>
+<dt>Progress</dt><dd>14 of 24 lectures done · Part 1 and Exam 1 finished · Part 2 in progress</dd>
+</dl>
+</section>
+
+<section>
+<h2>Progress, lecture by lecture</h2>
+<div class="table-wrap">
+<table class="log">
+<thead><tr><th>Lec</th><th>Topics</th><th>Status</th><th>When</th></tr></thead>
+<tbody>
+<tr class="part"><td colspan="4">Part 1 · Basic Concepts</td></tr>
+<tr><td class="num">01</td><td>Basic features of quantum mechanics: linearity, complex numbers, nondeterminism, superposition, entanglement</td><td><span class="tag done">Done</span></td><td class="when">Wk 3</td></tr>
+<tr><td class="num">02</td><td>Two-slit experiments, Mach-Zehnder interferometer, Elitzur-Vaidman bombs</td><td><span class="tag done">Done</span></td><td class="when">Wk 3</td></tr>
+<tr><td class="num">03</td><td>Photoelectric effect, Compton scattering, de Broglie wavelength <span class="tag exam">PS 1 due</span></td><td><span class="tag done">Done</span></td><td class="when">Wk 3</td></tr>
+<tr><td class="num">04</td><td>Galilean transformation of de Broglie wavelength, wave packets and group velocity</td><td><span class="tag done">Done</span></td><td class="when">Wk 4</td></tr>
+<tr><td class="num">05</td><td>Matter waves, momentum and position operators, Schrödinger equation <span class="tag exam">PS 2 due</span></td><td><span class="tag done">Done</span></td><td class="when">Wk 4</td></tr>
+<tr><td class="num">06</td><td>Interpreting the wavefunction, probability density and current, current conservation, Hermitian operators</td><td><span class="tag done">Done</span></td><td class="when">Wk 5</td></tr>
+<tr><td class="num">07</td><td>Expectation value of x, wave packets and uncertainty, time evolution, Fourier transforms, Parseval's theorem <span class="tag exam">PS 3 due</span></td><td><span class="tag done">Done</span></td><td class="when">Wk 5</td></tr>
+<tr><td class="num">08</td><td>Momentum expectation values, Hermitian operators, Ehrenfest theorem, commutators</td><td><span class="tag done">Done</span></td><td class="when">Wk 6</td></tr>
+<tr><td class="num">09</td><td>Observables, measurement postulate, uncertainty relation <span class="tag exam">PS 4 due</span></td><td><span class="tag done">Done</span></td><td class="when">Wk 6</td></tr>
+<tr class="exam"><td class="num">—</td><td><strong>Exam 1</strong> <span class=muted>· Taken Wk 7–8 · corrected Wk 9–10</span></td><td><span class="tag done">Done</span></td><td class="when">Wk 7–10</td></tr>
+<tr class="part"><td colspan="4">Part 2 · Quantum Physics in One-dimensional Potentials</td></tr>
+<tr><td class="num">10</td><td>Stationary states, boundary conditions, particle on a circle</td><td><span class="tag done">Done</span></td><td class="when">Wk 11</td></tr>
+<tr><td class="num">11</td><td>Infinite square well, properties of 1D potentials, finite square well</td><td><span class="tag done">Done</span></td><td class="when">Wk 11–12</td></tr>
+<tr><td class="num">12</td><td>Turning points, semiclassical approximation, features of wavefunctions <span class="tag exam">PS 5 due</span></td><td><span class="tag gap">Not logged yet</span></td><td class="when">PS 5 started Wk 12</td></tr>
+<tr><td class="num">13</td><td>Numerical solution by the shooting method</td><td><span class="tag gap">Not logged yet</span></td><td class="when">—</td></tr>
+<tr><td class="num">14</td><td>Delta-function potential, node theorem, harmonic oscillator setup <span class="tag exam">PS 6 due</span></td><td><span class="tag done">Done</span></td><td class="when">Wk 12–13</td></tr>
+<tr><td class="num">15</td><td>Hermite polynomials, algebraic harmonic oscillator (creation/annihilation operators)</td><td><span class="tag done">Done</span></td><td class="when">Wk 13</td></tr>
+<tr><td class="num">16</td><td>Scattering states, reflection and transmission coefficients, step potential <span class="tag exam">PS 7 due</span></td><td><span class="tag done">Done</span></td><td class="when">Wk 14</td></tr>
+<tr><td class="num">17</td><td>Ramsauer-Townsend effect, resonant transmission, scattering by finite-range potentials</td><td><span class="tag now">In progress</span></td><td class="when">Wk 14 (barrier tunneling)</td></tr>
+<tr class="exam"><td class="num">—</td><td><strong>Exam 2</strong></td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr><td class="num">18</td><td>1D scattering and phase shifts, Levinson's theorem</td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr class="part"><td colspan="4">Part 3 · Scattering, Angular Momentum and Central Potentials</td></tr>
+<tr><td class="num">19</td><td>Resonances, Breit-Wigner distribution, complex k-plane <span class="tag exam">PS 8 due</span></td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr><td class="num">20</td><td>Central potentials, angular momentum algebra, Legendre polynomials</td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr><td class="num">21</td><td>Radial equation, two-body problem, start of the hydrogen atom <span class="tag exam">PS 9 due</span></td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr><td class="num">22</td><td>Hydrogen atom: scales, series solution, energy quantization</td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr><td class="num">23</td><td>Hydrogen energy levels, virial theorem, orbits <span class="tag exam">PS 10 due</span></td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr><td class="num">24</td><td>Orbits and turning points, the simplest quantum system, discovering spin</td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+<tr class="exam"><td class="num">—</td><td><strong>Final Exam</strong></td><td><span class="tag ">Upcoming</span></td><td class="when">—</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted" style="margin-top:10px;font-size:14px">Lecture topics are summarized from the <a href="https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/calendar/">official course calendar</a>. “Week” means my VLD week, not MIT’s schedule.</p>
+</section>
+
+<section>
+<h2>Week by week</h2>
+<p class="muted">Newest first. Full reflections are on the <a href="journal.html">Journal</a> page.</p>
+<ul class="timeline"><li><span class="wk">Week 14 · Dec 3</span><p style="margin:2px 0 0">Scattering states, step potential, tunneling through a rectangular barrier; R and T practice problems.</p></li><li><span class="wk">Week 13 · Nov 26</span><p style="margin:2px 0 0">Quantum harmonic oscillator — differential-equation method and ladder operators.</p></li><li><span class="wk">Week 12 · Nov 19</span><p style="margin:2px 0 0">Finite square well, parity, delta-function potential. Started Problem Set 5.</p></li><li><span class="wk">Week 11 · Nov 12</span><p style="margin:2px 0 0">Started Part 2: stationary states, time-independent Schrödinger equation, infinite square well.</p></li><li><span class="wk">Week 10 · Nov 5</span><p style="margin:2px 0 0">Finished corrections: wave-packet time evolution and Fourier transform problems.</p></li><li><span class="wk">Week 9 · Oct 29</span><p style="margin:2px 0 0">Got Exam 1 back; started corrections on Ehrenfest theorem and Hermitian operator questions.</p></li><li><span class="wk">Week 8 · Oct 22</span><p style="margin:2px 0 0">Finished and submitted Exam 1.</p></li><li><span class="wk">Week 7 · Oct 15</span><p style="margin:2px 0 0">Started Exam 1 — split it into sections and paced myself.</p></li><li><span class="wk">Week 6 · Oct 6</span><p style="margin:2px 0 0">Lectures 8–9: Ehrenfest theorem, commutators, measurement postulate, uncertainty relation. Classical atom collapse problem (PS 1). <strong>Part 1 finished.</strong></p></li><li><span class="wk">Week 5 · Sep 29</span><p style="margin:2px 0 0">Lectures 6–7: probability current, Hermitian operators, wave-packet evolution, Fourier transforms. Problem Set 3.</p></li><li><span class="wk">Week 4 · Sep 22</span><p style="margin:2px 0 0">Lectures 4–5: de Broglie wavelength, wave packets, group velocity, momentum/position operators. Problem Set 2. Wrote my website bio.</p></li><li><span class="wk">Week 3 · Sep 17</span><p style="margin:2px 0 0">Started Part 1: wave mechanics, the Schrödinger equation, probability densities (through Lecture 3).</p></li><li><span class="wk">Week 2 · Sep 8</span><p style="margin:2px 0 0">Browsed MIT OCW and chose 8.04 Quantum Physics I; planned a learning schedule.</p></li></ul>
+</section>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<span><a href="index.html">← Back to Home</a> · Ian · Virtual Learning &amp; Development · Supervisor: Ms. Amna</span>
+<span>Last updated December 8, 2026 · Course materials from <a href="https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/">MIT OpenCourseWare</a> (CC BY-NC-SA 4.0)</span>
+</div></footer>
+</body>
+</html>

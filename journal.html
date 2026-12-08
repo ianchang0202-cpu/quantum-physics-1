@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal · Quantum Physics I · Ian's VLD Site</title>
+<meta name="description" content="Ian's weekly VLD journal for MIT 8.04 Quantum Physics I.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b2130'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23c08a2b'%3E%CF%88%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+<svg class="wave" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><polyline points="788,228.4 792,228.2 796,228.0 800,227.8 804,227.6 808,227.3 812,227.0 816,226.6 820,226.3 824,225.9 828,225.4 832,225.0 836,224.5 840,223.9 844,223.3 848,222.7 852,222.0 856,221.3 860,220.5 864,219.7 868,218.8 872,217.9 876,216.9 880,215.9 884,214.8 888,213.6 892,212.4 896,211.2 900,209.9 904,208.5 908,207.1 912,205.6 916,204.1 920,202.6 924,201.0 928,199.3 932,197.6 936,195.9 940,194.2 944,192.4 948,190.7 952,188.9 956,187.1 960,185.3 964,183.5 968,181.8 972,180.0 976,178.3 980,176.6 984,175.0 988,173.4 992,171.9 996,170.4 1000,169.1 1004,167.7 1008,166.5 1012,165.4 1016,164.3 1020,163.4 1024,162.6 1028,161.9 1032,161.2 1036,160.8 1040,160.4 1044,160.1 1048,160.0 1052,160.0 1056,160.1 1060,160.4 1064,160.8 1068,161.2 1072,161.9 1076,162.6 1080,163.4 1084,164.3 1088,165.4 1092,166.5 1096,167.7 1100,169.1 1104,170.4 1108,171.9 1112,173.4 1116,175.0 1120,176.6 1124,178.3 1128,180.0 1132,181.8 1136,183.5 1140,185.3 1144,187.1 1148,188.9 1152,190.7 1156,192.4 1160,194.2 1164,195.9 1168,197.6 1172,199.3 1176,201.0 1180,202.6 1184,204.1 1188,205.6 1192,207.1 1196,208.5 1200,209.9" fill="none" stroke="#c08a2b" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 6"/><polyline points="788,231.6 792,231.8 796,232.0 800,232.2 804,232.4 808,232.7 812,233.0 816,233.4 820,233.7 824,234.1 828,234.6 832,235.0 836,235.5 840,236.1 844,236.7 848,237.3 852,238.0 856,238.7 860,239.5 864,240.3 868,241.2 872,242.1 876,243.1 880,244.1 884,245.2 888,246.4 892,247.6 896,248.8 900,250.1 904,251.5 908,252.9 912,254.4 916,255.9 920,257.4 924,259.0 928,260.7 932,262.4 936,264.1 940,265.8 944,267.6 948,269.3 952,271.1 956,272.9 960,274.7 964,276.5 968,278.2 972,280.0 976,281.7 980,283.4 984,285.0 988,286.6 992,288.1 996,289.6 1000,290.9 1004,292.3 1008,293.5 1012,294.6 1016,295.7 1020,296.6 1024,297.4 1028,298.1 1032,298.8 1036,299.2 1040,299.6 1044,299.9 1048,300.0 1052,300.0 1056,299.9 1060,299.6 1064,299.2 1068,298.8 1072,298.1 1076,297.4 1080,296.6 1084,295.7 1088,294.6 1092,293.5 1096,292.3 1100,290.9 1104,289.6 1108,288.1 1112,286.6 1116,285.0 1120,283.4 1124,281.7 1128,280.0 1132,278.2 1136,276.5 1140,274.7 1144,272.9 1148,271.1 1152,269.3 1156,267.6 1160,265.8 1164,264.1 1168,262.4 1172,260.7 1176,259.0 1180,257.4 1184,255.9 1188,254.4 1192,252.9 1196,251.5 1200,250.1" fill="none" stroke="#c08a2b" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 6"/><polyline points="788,230.0 792,230.6 796,231.3 800,231.9 804,232.4 808,232.7 812,232.6 816,232.0 820,231.0 824,229.7 828,228.1 832,226.4 836,224.9 840,223.9 844,223.6 848,224.3 852,225.9 856,228.4 860,231.7 864,235.3 868,238.7 872,241.5 876,243.1 880,243.0 884,240.9 888,237.0 892,231.5 896,224.9 900,218.0 904,212.0 908,207.6 912,205.9 916,207.4 920,212.2 924,220.2 928,230.5 932,241.9 936,252.9 940,261.8 944,267.3 948,268.2 952,263.8 956,254.4 960,240.9 964,224.7 968,208.0 972,193.0 976,181.9 980,176.6 984,178.2 988,186.8 992,201.8 996,221.2 1000,242.8 1004,263.7 1008,281.0 1012,292.1 1016,295.4 1020,290.2 1024,276.9 1028,257.1 1032,233.4 1036,208.8 1040,186.7 1044,170.1 1048,161.1 1052,161.1 1056,170.1 1060,186.7 1064,208.8 1068,233.4 1072,257.1 1076,276.9 1080,290.2 1084,295.4 1088,292.1 1092,281.0 1096,263.7 1100,242.8 1104,221.2 1108,201.8 1112,186.8 1116,178.2 1120,176.6 1124,181.9 1128,193.0 1132,208.0 1136,224.7 1140,240.9 1144,254.4 1148,263.8 1152,268.2 1156,267.3 1160,261.8 1164,252.9 1168,241.9 1172,230.5 1176,220.2 1180,212.2 1184,207.4 1188,205.9 1192,207.6 1196,212.0 1200,218.0" fill="none" stroke="#c08a2b" stroke-opacity=".75" stroke-width="2.2"/></svg>
+<div class="wrap">
+<div class="topbar">
+<a class="brand" href="index.html">MIT 8.04 <span>·</span> Ian's VLD log</a>
+<nav class="main" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="course-log.html">Course Log</a></li><li><a href="journal.html" aria-current="page">Journal</a></li><li><a href="bio.html">Learner Bio</a></li><li><a href="evidence.html">Evidence</a></li></ul></nav>
+</div>
+<div class="hero small">
+<p class="kicker">Journal</p>
+<h1>Weekly reflections</h1>
+<p class="lede">One entry after every session, newest first. Each answers the same four questions so I can see how I’m actually working, not just what I covered.</p>
+</div>
+</div>
+</header>
+<main><div class="wrap">
+
+<section class="card">
+<div class="progress-head"><h2 style="margin:0">Focus over the semester</h2><span class="label">Average 3.7 / 4 · 13 entries</span></div>
+<div class="focus-chart" role="img" aria-label="Focus rating per week, weeks 2 to 14"><div class="col" title="Week 2: focus 3/4"><div class="b l3" style="height:75%"></div><span class="x">W2</span></div><div class="col" title="Week 3: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W3</span></div><div class="col" title="Week 4: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W4</span></div><div class="col" title="Week 5: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W5</span></div><div class="col" title="Week 6: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W6</span></div><div class="col" title="Week 7: focus 3/4"><div class="b l3" style="height:75%"></div><span class="x">W7</span></div><div class="col" title="Week 8: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W8</span></div><div class="col" title="Week 9: focus 3/4"><div class="b l3" style="height:75%"></div><span class="x">W9</span></div><div class="col" title="Week 10: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W10</span></div><div class="col" title="Week 11: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W11</span></div><div class="col" title="Week 12: focus 3/4"><div class="b l3" style="height:75%"></div><span class="x">W12</span></div><div class="col" title="Week 13: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W13</span></div><div class="col" title="Week 14: focus 4/4"><div class="b" style="height:100%"></div><span class="x">W14</span></div></div>
+<div class="legend"><span><i style="background:var(--blue)"></i>Level 4</span><span><i style="background:var(--amber)"></i>Level 3</span></div>
+<p class="muted" style="margin:12px 0 0;font-size:15px">My 3s line up with the hardest moments: choosing a course, starting Exam 1, facing my Exam 1 mistakes, and the finite square well.</p>
+</section>
+
+<section>
+<p class="label" style="margin-bottom:6px">Jump to</p>
+<ul class="jump"><li><a href="#week-14">W14</a></li><li><a href="#week-13">W13</a></li><li><a href="#week-12">W12</a></li><li><a href="#week-11">W11</a></li><li><a href="#week-10">W10</a></li><li><a href="#week-9">W9</a></li><li><a href="#week-8">W8</a></li><li><a href="#week-7">W7</a></li><li><a href="#week-6">W6</a></li><li><a href="#week-5">W5</a></li><li><a href="#week-4">W4</a></li><li><a href="#week-3">W3</a></li><li><a href="#week-2">W2</a></li></ul>
+</section>
+
+<section>
+<!-- NEW ENTRY: copy one <article class="entry"> block below, paste it at the TOP of this list, and change the week, date, focus and text. -->
+<article class="entry" id="week-14">
+<div class="entry-head"><div><h3>Week 14 · Dec 3 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I worked through 1D scattering states, step potentials, and quantum tunneling through a rectangular barrier. I also completed practice problems to calculate reflection and transmission probabilities.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Setting up and solving the system of four boundary-condition equations for the finite barrier involved tedious complex algebra. I handled it by organizing the coefficients systematically and verifying that R + T = 1 at the end to catch any arithmetic slips.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was a level 4 today. Seeing the exact math behind quantum tunneling—and how a particle can pass through a classically forbidden region—kept me focused from start to finish.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will begin reviewing all of Part 2 to prepare for upcoming assessments. I will revisit my notes on bound states and scattering side by side to make sure I can clearly distinguish when to apply each boundary condition.</p>
+</article>
+<article class="entry" id="week-13">
+<div class="entry-head"><div><h3>Week 13 · Nov 26 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I studied the quantum harmonic oscillator using both the differential equation approach and the algebraic method with raising and lowering operators. I learned how to derive the energy eigenvalues and eigenstates without solving heavy differential equations directly.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Keeping track of the normalization constants and commutator relations between the creation and annihilation operators was easy to mix up. I handled it by building a quick reference cheat sheet of operator rules and checking each derivation step carefully.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was a level 4 today. The algebraic ladder operator method was one of the most elegant techniques I have seen in the course so far, which kept me completely engaged.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will move on to 1D scattering states and potential barriers. I will keep using my operator cheat sheet to reinforce these algebraic tricks during upcoming problem sets.</p>
+</article>
+<article class="entry" id="week-12">
+<div class="entry-head"><div><h3>Week 12 · Nov 19 · Course: Quantum Physics 1</h3></div><span class="focus l3">Focus 3/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I covered the finite square well, symmetric potentials, parity, and the delta-function potential. I also started applying these concepts to Problem Set 5 to solve for bound-state energies.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Solving the transcendental equations for the finite square well was tricky since there is no simple closed-form algebraic answer. I handled this by plotting the equations graphically to find the intersections and verify the number of bound states.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was at a level 3 today. I hit a few slow patches while wrestling with boundary matching conditions at the well edges, which broke my rhythm slightly, though I still finished my planned readings.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will dive into the quantum harmonic oscillator. I will review my commutator identities from Part 1 beforehand so I am ready for the operator algebra ahead.</p>
+</article>
+<article class="entry" id="week-11">
+<div class="entry-head"><div><h3>Week 11 · Nov 12 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I officially started Part 2 of the course by studying stationary states and the time-independent Schrödinger equation. I worked through the infinite square well potential to see how boundary conditions naturally lead to energy quantization.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Visualizing how time-dependent solutions are built from superpositions of stationary states took some effort to grasp. I handled this by working through a few two-state superposition examples on paper to see how the probability density oscillates over time.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was a level 4 today. Moving into new material after finishing my Exam 1 corrections gave me a fresh burst of momentum, and I stayed fully locked in throughout the lecture.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will move on to the finite square well and parity. I will keep sketching potential wells and wavefunctions by hand so the boundary conditions stay intuitive.</p>
+</article>
+<article class="entry" id="week-10">
+<div class="entry-head"><div><h3>Week 10 · Nov 5 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I continued and completed the corrections for the remainder of Exam 1 today. I thoroughly reworked the final problems involving wave-packet time evolution and Fourier transforms until I could derive the correct results independently.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Re-learning the nuances of Fourier transforms for the wave-packet problems took a massive amount of mental effort. I overcame this by reaching out to AI tools to explain the specific steps I kept missing in the integral calculations until the math finally clicked.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was a level 4 today. I was highly motivated to close all my knowledge gaps and completely resolve my confusion before moving on to new course material.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will finally transition into the next major module of the course. I will keep my corrected exam nearby as a study guide to ensure I don't repeat the same conceptual mistakes going forward.</p>
+</article>
+<article class="entry" id="week-9">
+<div class="entry-head"><div><h3>Week 9 · Oct 29 · Course: Quantum Physics 1</h3></div><span class="focus l3">Focus 3/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I received my graded Exam 1 back and started correcting the mistakes I made. I focused primarily on the questions related to the Ehrenfest theorem and Hermitian operators where I lost the most points.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>It was frustrating to see errors in problems I thought I understood, especially small algebraic mistakes that derailed my final answers. I handled this by re-watching the specific lecture segments and comparing my steps line-by-line to the provided solutions.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was at a level 3. It was slightly demoralizing to face my errors initially, but I stayed committed to the process of understanding exactly where my logic went wrong.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>I will continue correcting the rest of my exam mistakes next week. I will make sure to write down the core concepts I misunderstood in my journal so I have a quick reference for the future.</p>
+</article>
+<article class="entry" id="week-8">
+<div class="entry-head"><div><h3>Week 8 · Oct 22 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I successfully finished all the remaining questions for Exam 1 today. I double-checked my mathematical derivations, reviewed my operator logic, and submitted my final answers for grading.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>I successfully finished all the remaining questions for Exam 1 today. I double-checked my mathematical derivations, reviewed my operator logic, and submitted my final answers for grading.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was a level 4 today. Knowing I had to finish the exam before the deadline kept me completely locked in and free from any outside distractions.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will start reviewing my graded exam to identify any mistakes. I will definitely keep using my scratch paper method for complex derivations, as it saved me from several careless algebraic errors today.</p>
+</article>
+<article class="entry" id="week-7">
+<div class="entry-head"><div><h3>Week 7 · Oct 15 · Course: Quantum Physics 1</h3></div><span class="focus l3">Focus 3/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I started working on Exam 1 for the course today. I focused on reviewing the material from Part 1 and tackling the initial problems involving wave mechanics and the Schrödinger equation.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Synthesizing all the basic concepts into a single comprehensive test environment was quite difficult and felt overwhelming. I handled it by breaking the exam into smaller, manageable sections and pacing myself so I wouldn't burn out.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was at a level 3 today. I felt a bit anxious when starting the exam, but I eventually settled into a good rhythm and got a solid amount of work done.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will finish the remaining sections of the exam. I plan to manage my time strictly so I don't rush through the final, more complex questions.</p>
+</article>
+<article class="entry" id="week-6">
+<div class="entry-head"><div><h3>Week 6 · Oct 6 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I finished Part 1: Basic Concepts by completing Lectures 8 and 9, which correspond to the material up to Problem Set 4, and worked through the classical atom collapse derivation from Problem Set 1. Specifically, I studied momentum expectation values, the general definition of expectation values for Hermitian operators, the Ehrenfest theorem, commutators, real eigenvalues, orthogonal eigenfunctions, the measurement postulate, and the uncertainty relation.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Evaluating the time derivatives of expectation values using commutators (Ehrenfest theorem) and setting up the differential equations for the radiative collapse of a classical electron required linking classical mechanics with operator algebra. I handled this by writing out each algebraic step and unit conversion on paper, verifying intermediate expressions before integrating.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was at level 4 focus today. Completing the final lectures of Part 1 alongside full problem set derivations demanded sustained attention, and I stayed fully engaged until both the conceptual proofs and numerical calculations were finished.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>Next session, I will catch up on the website part. I want to upload my journals before I move onto part 2.</p>
+</article>
+<article class="entry" id="week-5">
+<div class="entry-head"><div><h3>Week 5 · Sep 29 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I continued through Part 1: Basic Concepts, completing Lectures 6 and 7 up to where Problem Set 3 is due. I learned about the interpretation of the wavefunction, probability density and probability current, current conservation, and Hermitian operators. I also studied expectation values of position, wave packets and uncertainty, the time evolution and shape changes of wave packets, as well as Fourier transforms and Parseval’s Theorem. I then worked on Problem Set 3 to apply these concepts.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>The most challenging part was connecting the mathematical equations to their physical meaning, especially probability current, expectation values, and the time evolution of wave packets. Fourier transforms were also difficult because they required me to think about the same wavefunction in both position and momentum space. I handled this by breaking the equations into smaller steps, reviewing my notes, and using AI when I needed another explanation of a concept before returning to the problems.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was a 4. The material became more mathematically demanding, especially while working toward Problem Set 3, so I needed to stay focused throughout the session. I was able to finish the lectures and work through the assigned problems without getting distracted.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>I will keep using my journal and outside resources to help me understand difficult mathematical concepts instead of only trying to memorize formulas. Before moving on, I also want to review Problem Set 3 and make sure I understand why each method works, especially for uncertainty, expectation values, and Fourier transforms.</p>
+</article>
+<article class="entry" id="week-4">
+<div class="entry-head"><div><h3>Week 4 · Sep 22 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I continued through Part 1: Basic Concepts, completing Lectures 4 and 5 leading up to where Problem Set 2 is due. This involved learning about the Galilean transformation of the de Broglie wavelength, wave packets, and group velocity, followed by matter waves, momentum and position operators, and the Schrödinger equation. I also worked on my website part of biography.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>Applying the theoretical algebra to wave packets and utilizing operators for momentum and position was a major step up in difficulty. I handled it by maintaining my independent work style—using AI and my journals to break down the complex mathematical operations step-by-step until I could solve the problems in Problem Set 2.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I was a 4. Getting through the material for a problem set deadline required intense concentration, and I stayed completely locked into the derivations and problem-solving process.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>I will keep utilizing outside tools and my journal to decode the heavier math independently. Next session, I will review my submitted work for Problem Set 2 to catch any conceptual gaps before moving forward into the next module.</p>
+</article>
+<article class="entry" id="week-3">
+<div class="entry-head"><div><h3>Week 3 · Sep 17 · Course: Quantum Physics 1</h3></div><span class="focus">Focus 4/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I completed up to section 1.3 of the course. I learned about concepts of wave mechanics, the Schrödinger equation, and how to interpret probability densities and wave functions.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>I found out that some algebra, such as h-bar (reduced Planck constant), requires a higher understanding. I worked with AI and journals to understand it and continue on the course.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>4. I was completely locked in on what I am learning because I found that very interesting.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>I will start on part 2 of the course. I will continue this work style of trying to figure things out by myself using the tools given.</p>
+</article>
+<article class="entry" id="week-2">
+<div class="entry-head"><div><h3>Week 2 · Sep 8 · Course: Quantum Physics 1</h3></div><span class="focus l3">Focus 3/4</span></div>
+<h4>1 · What did I work on today?</h4><p>I haven’t started anything specific in the course today. I was deciding on my topic and then settled on Quantum Physics I from MIT.</p>
+<h4>2 · What was challenging, and how did I handle it?</h4><p>I didn’t initially have an idea about what to do, so I was browsing through the site without a goal. Then I found out that some of it might be related to my future career and decided to study something beforehand.</p>
+<h4>3 · How focused was I today? (1–4)</h4><p>I believe I was level 3 focused. I was looking for courses and planned my learning schedule.</p>
+<h4>4 · What will I do differently or keep doing next session?</h4><p>I will start on the basics of my course next session, start reading the first article it gives, and have an understanding of what I will do next week.</p>
+</article>
+</section>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<span><a href="index.html">← Back to Home</a> · Ian · Virtual Learning &amp; Development · Supervisor: Ms. Amna</span>
+<span>Last updated December 8, 2026 · Course materials from <a href="https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/">MIT OpenCourseWare</a> (CC BY-NC-SA 4.0)</span>
+</div></footer>
+</body>
+</html>
